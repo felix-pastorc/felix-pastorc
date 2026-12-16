@@ -1,0 +1,14 @@
+# Félix Pastor
+
+Ingeniería de Sistemas desde Cajamarca, Perú. Trabajo en desarrollo web y backend, automatización e infraestructura.
+
+## Proyectos
+
+- [manti](https://github.com/fekixd/manti) — Plataforma SaaS de mantenimiento preventivo con trazabilidad QR, reportes ITSE/SUNAFIL y marketplace de técnicos verificados para MYPES y hogares en Cajamarca. ([Demo en vivo](https://manti-cajamarca.vercel.app))
+- [andes-space-labs](https://github.com/fekixd/andes-space-labs) — AURA-7, aplicación web de monitoreo de salud, telemetría de 180 días, radiación EVARM y ritmo circadiano para misiones espaciales (NASA Space Apps Challenge 2026).
+
+## Stack utilizado en repositorios públicos
+
+- **Frontend:** React (18/19), TypeScript, JavaScript, Vite, Tailwind CSS
+- **UI y visualización:** Recharts, Framer Motion, Lucide React
+- **Despliegue:** Vercel

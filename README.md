@@ -4,6 +4,7 @@ Ingeniería de Sistemas desde Cajamarca, Perú. Trabajo en desarrollo web y back
 
 ## Proyectos
 
+- [dota2-telemetry-engine](https://github.com/felix-pastorc/dota2-telemetry-engine) — Motor local de ingesta de telemetría, sincronización oficial de parches y analítica estadística en tiempo real para partidas competitivas de Dota 2 (FastAPI, Selenium, Stratz GraphQL, OpenDota y Steam Web API).
 - [manti](https://github.com/felix-pastorc/manti) — Plataforma SaaS de mantenimiento preventivo con trazabilidad QR, reportes ITSE/SUNAFIL y marketplace de técnicos verificados para MYPES y hogares en Cajamarca. ([Demo en vivo](https://manti-cajamarca.vercel.app))
 - [andes-space-labs](https://github.com/felix-pastorc/andes-space-labs) — AURA-7, aplicación web de monitoreo de salud, telemetría de 180 días, radiación EVARM y ritmo circadiano para misiones espaciales (NASA Space Apps Challenge 2026).
 

@@ -10,6 +10,7 @@ Ingeniería de Sistemas desde Cajamarca, Perú. Trabajo en desarrollo web y back
 
 ## Stack utilizado en repositorios públicos
 
+- **Backend, automatización y datos:** Python, FastAPI, Uvicorn, Selenium, GraphQL, REST APIs
 - **Frontend:** React (18/19), TypeScript, JavaScript, Vite, Tailwind CSS
 - **UI y visualización:** Recharts, Framer Motion, Lucide React
 - **Despliegue:** Vercel

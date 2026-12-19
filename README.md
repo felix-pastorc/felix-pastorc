@@ -1,6 +1,6 @@
 # Hola, soy Félix Pastor 👋
 
-**Ingeniería de Sistemas (último ciclo · Tercio Estudiantil) · Universidad Nacional de Cajamarca**  
+**Ingeniería de Sistemas · último ciclo  · Universidad Nacional de Cajamarca**  
 Enfocado en desarrollo **Backend**, automatización y transición hacia **DevOps, Cloud y Platform Engineering**.
 
 - **Actualmente:** Practicante preprofesional de TI en el **Hospital Regional Docente de Cajamarca**, construyendo un sistema de colas virtuales FIFO dockerizado en **PHP 8.4 y Laravel**.
